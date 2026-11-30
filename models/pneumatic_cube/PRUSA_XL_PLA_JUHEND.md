@@ -1,13 +1,20 @@
 # Pneumaatilise kuubi printimine ja viimistlus
 
-## Praegune v05
+## Praegune v06
 
-Ava [Prusa XL 3MF](../../output/pneumatic_cube/pneumatic_cube_v05_xl_pla.3mf)
-või [XL 5T 3MF](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v05_XL5T_0p4_PLA_Tool1.3mf)
+Ava [Prusa XL 3MF](../../output/pneumatic_cube/pneumatic_cube_v06_xl_pla.3mf)
+või [XL 5T 3MF](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1.3mf)
 projektina koos seadetega. 5T versioon kasutab tööriista 1, 0,4 mm düüsi
-ja PLA-d. Mudel on pööratud nurgale. Sillakiirus on 18 mm/s ja järske
-üleulatusi prinditakse aeglasemalt. Väliste tugede hinnang on umbes
-0,72 g ning proovivõtus ei sattunud tugiradu õõnsusse ega avadesse.
+ja PLA-d. Olemas on ka [XL 5T G-code](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1.gcode).
+
+Kuup toetub 45° nurga all pikale alumisele servale. Esimese kihi kiirus on
+20 mm/s ja 12 mm välimine nakkääris on detailiga ühendatud. Viilutatud
+radade järgi katab kuup esimesel kihil umbes 166 mm² ning koos ühendatud
+nakkäärisega 2 022 mm² alust. Nakkumist kinnitab järgmine prooviprint.
+
+XL 5T printimise hinnang on 48,98 g ja 5 h 34 min. Väliseid tugesid kulub
+1,63 g ning need lõpevad 5,8 mm kõrgusel. Kontrollitud tugirajad jäävad
+õõnsusest ja avadest välja. Sillakiirus on 18 mm/s.
 
 ## Varasema v04 failid ja seaded
 

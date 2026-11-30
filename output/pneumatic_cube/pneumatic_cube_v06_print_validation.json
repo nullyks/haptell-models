@@ -1,0 +1,88 @@
+{
+  "slicing": {
+    "model_version": "pneumatic-v06-edge-adhesion",
+    "orientation": "right-edge",
+    "support_mode": "external",
+    "transform_3x4": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.7071067811865475,
+        0.0,
+        -0.7071067811865475,
+        0.0
+      ],
+      [
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865475,
+        53.88606889504647
+      ]
+    ],
+    "source_stl_sha256": "69729c70fa65c23ad0c8c1204af939639c594b2b4e3e1dbee792778a9db63f7a",
+    "oriented_stl_sha256": "3cd8e6a2c9658ff8c061b1f28e824a67e1f7ec9983b89818fe660cdbf550cd9a",
+    "profile_sha256": "190e3b94537be0e89e34ab043467a35850f5dd74bdecf3dc9c14bd577a8dc023",
+    "project_sha256": "64cffc677155139febd0e194e90f528a04f1ce1deea13114a6f783d28c662308",
+    "gcode_sha256": "0d837c658ac96d0dec1a5122986a4473bdb82b6876dce5a71a02697c6e3e4f05",
+    "modifiers": [
+      "SupportEnforcer",
+      "SupportBlocker"
+    ],
+    "statistics": {
+      "filament used [mm]": "16404.34",
+      "filament used [cm3]": "39.46",
+      "filament used [g]": "48.93",
+      "estimated printing time (normal mode)": "5h 33m 50s",
+      "estimated printing time (silent mode)": "6h 6m 39s"
+    }
+  },
+  "toolpath_checks": {
+    "orientation": "right-edge",
+    "support_mode": "external",
+    "feature_mass_g": {
+      "Custom": 0.057,
+      "Skirt/Brim": 0.462,
+      "Support material": 0.947,
+      "Perimeter": 27.609,
+      "External perimeter": 17.45,
+      "Overhang perimeter": 0.132,
+      "Solid infill": 1.379,
+      "Support material interface": 0.682,
+      "Top solid infill": 0.117,
+      "Bridge infill": 0.093
+    },
+    "support_mass_g": 1.629,
+    "support_samples_inside_cavity": 0,
+    "support_samples_inside_shell_envelope": 0,
+    "support_z_max_mm": 5.8,
+    "bridge_paths": 311,
+    "max_sampled_free_bridge_mm": 3.519,
+    "worst_bridge": {
+      "z": 106.1,
+      "start": [
+        -15.767,
+        3.568,
+        106.1
+      ],
+      "end": [
+        -15.767,
+        -4.643,
+        106.1
+      ]
+    },
+    "one_printable_model": true,
+    "project_mesh_max_vertex_error_mm": 1.9578476499935888e-06,
+    "statistics": {
+      "filament used [mm]": "16404.34",
+      "filament used [cm3]": "39.46",
+      "filament used [g]": "48.93",
+      "estimated printing time (normal mode)": "5h 33m 50s",
+      "estimated printing time (silent mode)": "6h 6m 39s"
+    },
+    "scope": "Analytic geometry and sampled actual G-code. Not a physical bridge, surface, membrane, pressure or support-removal test."
+  }
+}

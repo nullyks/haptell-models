@@ -1,0 +1,119 @@
+{
+  "slicing": {
+    "model_version": "pneumatic-v06-edge-adhesion",
+    "orientation": "right-edge",
+    "support_mode": "external",
+    "transform_3x4": [
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.7071067811865475,
+        0.0,
+        -0.7071067811865475,
+        0.0
+      ],
+      [
+        -0.7071067811865475,
+        0.0,
+        0.7071067811865475,
+        53.88606889504647
+      ]
+    ],
+    "source_stl_sha256": "69729c70fa65c23ad0c8c1204af939639c594b2b4e3e1dbee792778a9db63f7a",
+    "oriented_stl_sha256": "3cd8e6a2c9658ff8c061b1f28e824a67e1f7ec9983b89818fe660cdbf550cd9a",
+    "profile_sha256": "d9e4450cfd44af6bf63c6f8b0baa6c43abda25a581a1c1c53e32a318bb4957ad",
+    "project_sha256": "1fe17c89eea2330d6507a7a44e4b0ac3dc21ab7a5c2422c83fff2e1f445c3e99",
+    "gcode_sha256": "dc0793ec38d8790ca4f85077225f756c23ab5ef19c855b962aa909963f2350b9",
+    "modifiers": [
+      "SupportEnforcer",
+      "SupportBlocker"
+    ],
+    "statistics": {
+      "filament used [mm]": "16422.34, 0.00, 0.00, 0.00, 0.00",
+      "filament used [cm3]": "39.50, 0.00, 0.00, 0.00, 0.00",
+      "filament used [g]": "48.98, 0.00, 0.00, 0.00, 0.00",
+      "estimated printing time (normal mode)": "5h 33m 47s",
+      "estimated printing time (silent mode)": "6h 6m 37s"
+    }
+  },
+  "toolpath_checks": {
+    "orientation": "right-edge",
+    "support_mode": "external",
+    "feature_mass_g": {
+      "Custom": 0.116,
+      "Skirt/Brim": 0.462,
+      "Support material": 0.947,
+      "Perimeter": 27.609,
+      "External perimeter": 17.45,
+      "Overhang perimeter": 0.132,
+      "Solid infill": 1.379,
+      "Support material interface": 0.682,
+      "Top solid infill": 0.117,
+      "Bridge infill": 0.093
+    },
+    "support_mass_g": 1.629,
+    "support_samples_inside_cavity": 0,
+    "support_samples_inside_shell_envelope": 0,
+    "support_z_max_mm": 5.8,
+    "bridge_paths": 311,
+    "max_sampled_free_bridge_mm": 3.519,
+    "worst_bridge": {
+      "z": 106.1,
+      "start": [
+        -15.767,
+        3.568,
+        106.1
+      ],
+      "end": [
+        -15.767,
+        -4.643,
+        106.1
+      ]
+    },
+    "one_printable_model": true,
+    "project_mesh_max_vertex_error_mm": 1.9578476499935888e-06,
+    "statistics": {
+      "filament used [mm]": "16422.34, 0.00, 0.00, 0.00, 0.00",
+      "filament used [cm3]": "39.50, 0.00, 0.00, 0.00, 0.00",
+      "filament used [g]": "48.98, 0.00, 0.00, 0.00, 0.00",
+      "estimated printing time (normal mode)": "5h 33m 47s",
+      "estimated printing time (silent mode)": "6h 6m 37s"
+    },
+    "scope": "Analytic geometry and sampled actual G-code. Not a physical bridge, surface, membrane, pressure or support-removal test."
+  },
+  "first_layer_footprint": {
+    "scope": "First-layer deposited XY footprint estimated from G-code path positions, extrusion and 0.20 mm layer height. No adhesion strength measurement.",
+    "v05_corner_XL5T": {
+      "part_area_mm2": 8.4,
+      "part_span_mm": [
+        3.3,
+        3.3
+      ],
+      "brim_area_mm2": 277.0,
+      "part_and_attached_brim_area_mm2": 8.4,
+      "part_and_attached_brim_span_mm": [
+        3.3,
+        3.3
+      ],
+      "support_area_mm2": 552.4
+    },
+    "v06_right_edge_XL5T": {
+      "part_area_mm2": 165.9,
+      "part_span_mm": [
+        57.95,
+        2.92
+      ],
+      "brim_area_mm2": 1859.3,
+      "part_and_attached_brim_area_mm2": 2022.4,
+      "part_and_attached_brim_span_mm": [
+        81.78,
+        26.58
+      ],
+      "support_area_mm2": 452.1
+    }
+  }
+}

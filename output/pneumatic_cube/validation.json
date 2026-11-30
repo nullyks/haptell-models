@@ -1,5 +1,5 @@
 {
-  "model_version": "pneumatic-v05-1p80-wall-reprint",
+  "model_version": "pneumatic-v06-edge-adhesion",
   "body_bounds_mm": [
     85.0,
     85.0,
@@ -179,31 +179,31 @@
   "boundary_edges": 0,
   "non_manifold_edges": 0,
   "volume_mm3": 38162.242601588565,
-  "print_orientation": "corner",
+  "print_orientation": "right-edge",
   "print_transform_3x4": [
     [
-      0.7071067811865475,
-      -0.7071067811865475,
+      0.0,
+      1.0,
       0.0,
       0.0
     ],
     [
-      0.4082482904638631,
-      0.4082482904638631,
-      -0.8164965809277261,
+      -0.7071067811865475,
+      0.0,
+      -0.7071067811865475,
       0.0
     ],
     [
-      0.5773502691896258,
-      0.5773502691896258,
-      0.5773502691896258,
-      62.63124985879422
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865475,
+      53.88606889504646
     ]
   ],
   "print_bounds_mm": [
-    107.7767,
-    119.8098,
-    125.2615
+    85.0,
+    107.7692,
+    107.7713
   ],
   "limits": "Physical print, aperture finish and membrane behavior require a test."
 }

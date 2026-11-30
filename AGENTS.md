@@ -116,7 +116,7 @@ permanent trial archives.
 
 ## Current pneumatic cube — separate one-piece family
 
-- Generator: generate_pneumatic_cube_stl.py, pneumatic-v05-1p80-wall-reprint.
+- Generator: generate_pneumatic_cube_stl.py, pneumatic-v06-edge-adhesion.
   Outputs: output/pneumatic_cube/. Archive family: pneumatic_cube.
 - Keep 85 × 85 × 85 mm and R15 exterior rounding. The cavity follows the
   exterior at a 1.80 mm nominal wall thickness, giving an 81.4 mm rounded
@@ -125,16 +125,19 @@ permanent trial archives.
   and Ø12 mm (one centered underneath). There are 14 separate openings.
   The client prioritized a 2.5 mm minimum web and allowed center shifts.
   The sampled minimum web between eased exterior rims is 2.8 mm.
-- Selected print orientation: corner-down. The print STL and 3MFs are already
-  oriented. Generic PLA, XL IS 0.4 mm, layers 0.15/0.20 mm, five perimeters,
-  18% Gyroid, 6/6 solid layers, 8 mm brim, enforcer-controlled bed-only Snug.
-  Open the 3MF as a project with its settings and modifiers. Keep the 90°
-  bridge angle, 18 mm/s bridge speed and reduced dynamic overhang speeds.
-- Use the versioned v05 project. The XL 5T job uses tool 1 and estimates
-  about 48 g and 6 h 6 min, including about 0.72 g of external support.
-  No sampled support paths entered the cavity or openings.
-- v05 archive: 2026-11-28_084423_c989b10e. V04 print feedback documented
-  loose paths and torn material by opening rims.
+- Selected print orientation: 45° on the long lower right edge. The print STL
+  and 3MFs are already oriented. Generic PLA, XL IS 0.4 mm, layers 0.15/0.20 mm,
+  five perimeters, 18% Gyroid, 6/6 solid layers, 12 mm outer brim with zero
+  separation, 20 mm/s first layer and enforcer-controlled bed-only Snug. Keep
+  the 90° bridge angle, 18 mm/s bridge speed and reduced dynamic overhang speeds.
+  Open the versioned v06 3MF as a project with its settings and modifiers.
+- The XL 5T job uses tool 1 and estimates 48.98 g and 5 h 34 min, including
+  1.63 g of external support. Sampled support paths stay outside the cavity
+  and openings. The G-code estimates 166 mm² of first-layer model footprint
+  and 2,022 mm² with the attached brim. Physical adhesion needs a retry.
+- v06 archive: 2026-11-30_080829_4fccfac9. The v05 corner-down print detached
+  from the bed, according to the print note in 2026-11-28_084423_c989b10e.
+  V04 print feedback documented loose paths and torn material by opening rims.
 - v04 archive: 2026-11-25_152034_f2d94108. Spherical v03: 2026-11-25_110139_1ef103dc.
 - v02 archive: 2026-11-20_134313_71c0bcd8. v01: 2026-11-10_194955_a4bccfb6.
   See models/pneumatic_cube/README.md and PRUSA_XL_PLA_JUHEND.md.

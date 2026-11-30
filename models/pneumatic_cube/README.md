@@ -1,13 +1,21 @@
-# Pneumaatiline kuup v05
+# Pneumaatiline kuup v06
 
 Seina nimipaksus on **1,80 mm**. Õõnsus järgib kuubi väliskuju, sisemõõt on
 **81,4 mm** ja siseraadius **R13,2**. Korpus on 85 mm, välisservad R15.
 Kõik 14 ava säilitavad v04 välismõõdud ja paigutuse.
 
+- [Prusa XL 5T v06 G-code](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1.gcode) ja [3MF](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1.3mf) tööriistale 1, 0,4 mm düüsile ja PLA-le.
+- [Ühe tööriistaga Prusa XL v06 3MF](../../output/pneumatic_cube/pneumatic_cube_v06_xl_pla.3mf).
 - [Praegune STL](../../output/pneumatic_cube/pneumatic_cube.stl) ja [prindiasendis STL](../../output/pneumatic_cube/pneumatic_cube_print.stl).
+- [Geomeetria kontroll](../../output/pneumatic_cube/validation.json), [XL 5T prindiradade ja nakkepinna kontroll](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1_validation.json) ja [v06 arhiivirevisjon](revisions/2026-11-30_080829_4fccfac9/).
+
+## Ajalooline v05
+
+V05 geomeetriaga kuup eraldus nurgal printides aluselt. [Prinditagasiside](revisions/2026-11-28_084423_c989b10e/print_notes.md).
+
 - [Prusa XL v05 3MF](../../output/pneumatic_cube/pneumatic_cube_v05_xl_pla.3mf).
 - [Prusa XL 5T v05 3MF](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v05_XL5T_0p4_PLA_Tool1.3mf) ja [v05 G-code](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v05_XL5T_0p4_PLA_Tool1.gcode).
-- [Geomeetria kontroll](../../output/pneumatic_cube/validation.json), [prindiradade kontroll](../../output/pneumatic_cube/pneumatic_cube_v05_toolpath_checks.json) ja [v05 arhiivirevisjon](revisions/2026-11-28_084423_c989b10e/).
+- [V05 prindiradade kontroll](../../output/pneumatic_cube/pneumatic_cube_v05_toolpath_checks.json) ja [v05 arhiivirevisjon](revisions/2026-11-28_084423_c989b10e/).
 
 ## Ajalooline v04
 

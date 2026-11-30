@@ -16,7 +16,7 @@ from scipy.spatial import cKDTree
 
 from model_archive import preserve_models
 
-MODEL_VERSION = "pneumatic-v05-1p80-wall-reprint"
+MODEL_VERSION = "pneumatic-v06-edge-adhesion"
 OUTER_SIZE = 85.0
 OUTER_RADIUS = 15.0
 WALL_THICKNESS = 1.80
@@ -26,7 +26,7 @@ INNER_BLEND = 0.35
 INNER_CHANNEL_SCALE = 0.65
 GRID_STEP = 0.22
 MESH_TOLERANCE = 0.018
-PRINT_ORIENTATION = "corner"
+PRINT_ORIENTATION = "right-edge"
 OUTPUT = Path("output/pneumatic_cube")
 
 
