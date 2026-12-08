@@ -75,7 +75,7 @@ def prepare(destination, orientation=cube.PRINT_ORIENTATION, support="external",
     if profile_source is None:
         profile_source = saved if saved.exists() else ROOT / "output/rounded_cube_box/prusa_xl_04_pla_bottom.ini"
     values = profile_values(profile_source)
-    values.update({"layer_height": "0.15", "first_layer_height": "0.2", "perimeters": "5",
+    values.update({"layer_height": "0.1", "first_layer_height": "0.2", "perimeters": "5",
         "fill_density": "18%", "fill_pattern": "gyroid", "top_solid_layers": "6", "bottom_solid_layers": "6",
         "brim_type": "outer_only", "brim_width": "12", "brim_separation": "0", "first_layer_speed": "20",
         "bridge_speed": "18", "bridge_fan_speed": "100", "bridge_angle": "90",
@@ -88,6 +88,13 @@ def prepare(destination, orientation=cube.PRINT_ORIENTATION, support="external",
         "raft_layers": "0", "external_perimeter_speed": "23", "overhangs": "1",
         "enable_dynamic_overhang_speeds": "1", "overhang_speed_0": "12", "overhang_speed_1": "17",
         "overhang_speed_2": "22", "overhang_speed_3": "70%", "avoid_crossing_perimeters": "1"})
+    # PrusaSlicer stores one value per filament slot on the XL multi-tool profile.
+    filament_count = len(values["nozzle_diameter"].split(","))
+    values.update({key: ",".join([value] * filament_count) for key, value in {
+        "first_layer_temperature": "215", "temperature": "210",
+        "min_fan_speed": "100", "max_fan_speed": "100",
+        "slowdown_below_layer_time": "15",
+    }.items()})
     profile = destination / "prusa_xl_04_pla.ini"
     profile.write_text("\n".join(f"{k} = {v}" for k, v in sorted(values.items())) + "\n", encoding="utf-8")
     project, gcode = destination / "pneumatic_cube_xl_pla.3mf", destination / "pneumatic_cube_xl_pla.gcode"
@@ -121,6 +128,7 @@ def prepare(destination, orientation=cube.PRINT_ORIENTATION, support="external",
             k, v = line[2:].split(" = ", 1)
             footer[k] = v
     for key in ("layer_height", "brim_type", "brim_width", "brim_separation", "first_layer_speed",
+                "first_layer_temperature", "temperature", "min_fan_speed", "max_fan_speed", "slowdown_below_layer_time",
                 "bridge_angle", "support_material", "support_material_auto",
                 "support_material_style", "support_material_buildplate_only", "printer_model"):
         assert footer.get(key) == values[key], (key, footer.get(key), values[key])

@@ -1,20 +1,22 @@
 # Pneumaatilise kuubi printimine ja viimistlus
 
-## Praegune v06
+## Praegune v06 kordusprint
 
-Ava [Prusa XL 3MF](../../output/pneumatic_cube/pneumatic_cube_v06_xl_pla.3mf)
-või [XL 5T 3MF](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1.3mf)
+Ava [Prusa XL 3MF](../../output/pneumatic_cube/pneumatic_cube_v06_fine_xl_pla.3mf)
+või [XL 5T 3MF](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_fine_XL5T_0p4_PLA_Tool1.3mf)
 projektina koos seadetega. 5T versioon kasutab tööriista 1, 0,4 mm düüsi
-ja PLA-d. Olemas on ka [XL 5T G-code](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_XL5T_0p4_PLA_Tool1.gcode).
+ja PLA-d. Olemas on ka [XL 5T G-code](../../output/prusa_xl_5t_pla_04/pneumatic_cube_v06_fine_XL5T_0p4_PLA_Tool1.gcode).
 
 Kuup toetub 45° nurga all pikale alumisele servale. Esimese kihi kiirus on
-20 mm/s ja 12 mm välimine nakkääris on detailiga ühendatud. Viilutatud
-radade järgi katab kuup esimesel kihil umbes 166 mm² ning koos ühendatud
-nakkäärisega 2 022 mm² alust. Nakkumist kinnitab järgmine prooviprint.
+20 mm/s ja 12 mm välimine nakkääris on detailiga ühendatud. Esimese kihi
+kõrgus on 0,20 mm ja düüsitemperatuur 215 °C. Järgmised mudelikihid on
+0,10 mm ja düüsitemperatuur on 210 °C. Ventilaator töötab alates kolmandast
+kihist täiskiirusel. Viilutaja aeglustab lühemaid, alla 15 sekundi kihte.
 
-XL 5T printimise hinnang on 48,98 g ja 5 h 34 min. Väliseid tugesid kulub
-1,63 g ning need lõpevad 5,8 mm kõrgusel. Kontrollitud tugirajad jäävad
-õõnsusest ja avadest välja. Sillakiirus on 18 mm/s.
+XL 5T printimise hinnang on 49,05 g ja 8 h 1 min. Väliseid tugesid kulub
+1,57 g ning need lõpevad 5,95 mm kõrgusel. Kontrollitud tugirajad jäävad
+õõnsusest ja avadest välja. Sillakiirus on 18 mm/s. Pinna viimistlus vajab
+prooviprindil kontrollimist.
 
 ## Varasema v04 failid ja seaded
 

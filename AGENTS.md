@@ -126,17 +126,20 @@ permanent trial archives.
   The client prioritized a 2.5 mm minimum web and allowed center shifts.
   The sampled minimum web between eased exterior rims is 2.8 mm.
 - Selected print orientation: 45° on the long lower right edge. The print STL
-  and 3MFs are already oriented. Generic PLA, XL IS 0.4 mm, layers 0.15/0.20 mm,
+  and 3MFs are already oriented. Generic PLA, XL IS 0.4 mm, layers 0.10/0.20 mm,
   five perimeters, 18% Gyroid, 6/6 solid layers, 12 mm outer brim with zero
   separation, 20 mm/s first layer and enforcer-controlled bed-only Snug. Keep
   the 90° bridge angle, 18 mm/s bridge speed and reduced dynamic overhang speeds.
-  Open the versioned v06 3MF as a project with its settings and modifiers.
-- The XL 5T job uses tool 1 and estimates 48.98 g and 5 h 34 min, including
-  1.63 g of external support. Sampled support paths stay outside the cavity
-  and openings. The G-code estimates 166 mm² of first-layer model footprint
-  and 2,022 mm² with the attached brim. Physical adhesion needs a retry.
+  Open the v06 fine-layer 3MF as a project with its settings and modifiers.
+- The fine-layer XL 5T job uses tool 1 at 215 °C for the first layer and
+  210 °C thereafter, with full cooling from layer 3 and slicer slowdown
+  below 15 seconds per layer. It estimates 49.05 g and 8 h 1 min, including
+  1.57 g of external support. Sampled support paths stay outside the cavity
+  and openings. The model and brim paths on the first layer match the original
+  v06 job. Physical surface finish still needs a print check.
 - v06 archive: 2026-11-30_080829_4fccfac9. The v05 corner-down print detached
   from the bed, according to the print note in 2026-11-28_084423_c989b10e.
+  The original v06 print had uneven, melted-looking walls per user feedback.
   V04 print feedback documented loose paths and torn material by opening rims.
 - v04 archive: 2026-11-25_152034_f2d94108. Spherical v03: 2026-11-25_110139_1ef103dc.
 - v02 archive: 2026-11-20_134313_71c0bcd8. v01: 2026-11-10_194955_a4bccfb6.
